@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "32785:80"
+    restart: always
